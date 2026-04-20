@@ -70,6 +70,11 @@ This repository tracks the most useful tools, projects, and learning resources i
 - What it is: AI-first code editor with agentic workflows
 - Best for: developers who want premium editor-native AI productivity
 
+### OpenMagic
+- Website: https://github.com/Kalmuraee/OpenMagic
+- What it is: browser-side AI coding toolbar for live web app edits with context capture and approved diffs
+- Best for: developers who need to edit real web apps with approval-gated changes
+
 ## Terminal AI Assistants
 
 ### OpenClaw
