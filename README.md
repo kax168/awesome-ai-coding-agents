@@ -65,6 +65,10 @@ This repository tracks the most useful tools, projects, and learning resources i
 - What it is: AI coding assistant focused on practical code generation and editing
 - Best for: everyday development tasks with strong VS Code usage
 
+### OpenMagic
+- What it is: AI-powered coding toolbar for any web app that captures element context, previews diffs, and applies approved changes through a reverse proxy.
+- Best for: browser-based workflows and context-aware edits inside live applications.
+
 ### Cursor
 - Website: https://www.cursor.com/
 - What it is: AI-first code editor with agentic workflows
