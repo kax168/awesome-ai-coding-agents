@@ -35,6 +35,7 @@ This repository tracks the most useful tools, projects, and learning resources i
 - [Terminal AI Assistants](#terminal-ai-assistants)
 - [Code Review and PR Automation](#code-review-and-pr-automation)
 - [Open Source Agent Frameworks](#open-source-agent-frameworks)
+- [Developer Workflow Observability](#developer-workflow-observability)
 - [Learning Resources](#learning-resources)
 - [How to Choose](#how-to-choose)
 
@@ -117,6 +118,13 @@ This repository tracks the most useful tools, projects, and learning resources i
 - GitHub: https://github.com/crewAIInc/crewAI
 - Angle: multi-agent systems for task planning and execution
 
+## Developer Workflow Observability
+
+### ax
+- GitHub: https://github.com/Necmttn/ax
+- What it is: local telemetry and recall graph for coding-agent sessions, tool calls, skills, hooks, and costs
+- Best for: developers comparing workflows across Claude Code, Codex, Pi, OpenCode, and Cursor
+
 ## Learning Resources
 
 - Top AI GitHub Repositories in 2026: https://blog.bytebytego.com/p/top-ai-github-repositories-in-2026
@@ -132,6 +140,7 @@ Choose based on your workflow:
 - **Autonomous repo work:** OpenHands, SWE-agent
 - **PR review:** CodeRabbit, Graphite Diamond
 - **Build your own agent system:** AutoGen, LangGraph, CrewAI
+- **Workflow observability and recall:** ax
 
 ## SEO keywords covered
 
